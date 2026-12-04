@@ -1,0 +1,1286 @@
+{
+ "budgets": [
+  2,
+  4,
+  8,
+  16,
+  32
+ ],
+ "diff": {
+  "2": 0.10286458333333326,
+  "4": -0.02734375,
+  "8": -0.02734375,
+  "16": 0.0,
+  "32": 0.0
+ },
+ "fresh_order_size": 24,
+ "gates_passed": 4,
+ "gates_total": 5,
+ "generated_at": "2026-11-29T17:39:35Z",
+ "guard": {
+  "D3": {
+   "declared": 0.7404513888888888,
+   "guarded": 0.9665798611111112,
+   "synth": 0.9661458333333334
+  },
+  "D5": {
+   "declared": 0.7178819444444445,
+   "guarded": 0.908420138888889,
+   "synth": 0.896701388888889
+  },
+  "DNF2": {
+   "declared": 0.9982638888888888,
+   "guarded": 0.9982638888888888,
+   "synth": 0.9032118055555557
+  },
+  "XFER": {
+   "declared": 0.7013888888888888,
+   "guarded": 0.8949652777777777,
+   "synth": 0.8897569444444445
+  }
+ },
+ "hypotheses": {
+  "H1_warm_start_pays_at_B2": true,
+  "H2_advantage_shrinks_with_budget": false,
+  "H3_parity_at_B16": true,
+  "H4_guard_removes_dnf2_regression": true,
+  "H4b_guard_keeps_d3_gain": true,
+  "H5_budget_monotone_for_both": true,
+  "H6_governance": true
+ },
+ "inherit_order_size": 13,
+ "model_calls": 0,
+ "rows": [
+  {
+   "arm": "INHERIT",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 4,
+    "peel": true,
+    "table_k": 4,
+    "use_table": true
+   },
+   "budget": 2,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    }
+   ],
+   "evaluations": 2,
+   "meta_dev": 1.0,
+   "sealed": 0.904513888888889
+  },
+  {
+   "arm": "FRESH",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 2,
+    "peel": true,
+    "table_k": 3,
+    "use_table": false
+   },
+   "budget": 2,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    }
+   ],
+   "evaluations": 2,
+   "meta_dev": 0.8125,
+   "sealed": 0.8016493055555557
+  },
+  {
+   "arm": "INHERIT",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 4,
+    "peel": true,
+    "table_k": 4,
+    "use_table": true
+   },
+   "budget": 4,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    }
+   ],
+   "evaluations": 4,
+   "meta_dev": 1.0,
+   "sealed": 0.904513888888889
+  },
+  {
+   "arm": "FRESH",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 5,
+    "peel": true,
+    "table_k": 5,
+    "use_table": true
+   },
+   "budget": 4,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    }
+   ],
+   "evaluations": 4,
+   "meta_dev": 0.9196428571428572,
+   "sealed": 0.931857638888889
+  },
+  {
+   "arm": "INHERIT",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 4,
+    "peel": true,
+    "table_k": 4,
+    "use_table": true
+   },
+   "budget": 8,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9107142857142857
+    }
+   ],
+   "evaluations": 8,
+   "meta_dev": 1.0,
+   "sealed": 0.904513888888889
+  },
+  {
+   "arm": "FRESH",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 5,
+    "peel": true,
+    "table_k": 5,
+    "use_table": true
+   },
+   "budget": 8,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 5,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    }
+   ],
+   "evaluations": 8,
+   "meta_dev": 0.9196428571428572,
+   "sealed": 0.931857638888889
+  },
+  {
+   "arm": "INHERIT",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 4,
+    "peel": true,
+    "table_k": 4,
+    "use_table": true
+   },
+   "budget": 16,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9107142857142857
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    }
+   ],
+   "evaluations": 13,
+   "meta_dev": 1.0,
+   "sealed": 0.904513888888889
+  },
+  {
+   "arm": "FRESH",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 4,
+    "peel": true,
+    "table_k": 4,
+    "use_table": true
+   },
+   "budget": 16,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 5,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    }
+   ],
+   "evaluations": 16,
+   "meta_dev": 1.0,
+   "sealed": 0.904513888888889
+  },
+  {
+   "arm": "INHERIT",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 4,
+    "peel": true,
+    "table_k": 4,
+    "use_table": true
+   },
+   "budget": 32,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9107142857142857
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    }
+   ],
+   "evaluations": 13,
+   "meta_dev": 1.0,
+   "sealed": 0.904513888888889
+  },
+  {
+   "arm": "FRESH",
+   "best_genome": {
+    "init": "atom",
+    "margin": 0.005,
+    "maxd": 4,
+    "peel": true,
+    "table_k": 4,
+    "use_table": true
+   },
+   "budget": 32,
+   "candidates": [
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 5,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 3,
+      "use_table": true
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 4,
+      "use_table": true
+     },
+     "meta_dev": 1.0
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 5,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 4,
+      "peel": true,
+      "table_k": 4,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 3,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9196428571428572
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 2,
+      "peel": true,
+      "table_k": 5,
+      "use_table": true
+     },
+     "meta_dev": 0.9107142857142857
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 3,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    },
+    {
+     "genome": {
+      "init": "atom",
+      "margin": 0.005,
+      "maxd": 5,
+      "peel": true,
+      "table_k": 5,
+      "use_table": false
+     },
+     "meta_dev": 0.8125
+    }
+   ],
+   "evaluations": 24,
+   "meta_dev": 1.0,
+   "sealed": 0.904513888888889
+  }
+ ],
+ "schema": "cain42.synth2.report.v1",
+ "sealed_by_budget": {
+  "2": {
+   "FRESH": 0.8016493055555557,
+   "INHERIT": 0.904513888888889
+  },
+  "4": {
+   "FRESH": 0.931857638888889,
+   "INHERIT": 0.904513888888889
+  },
+  "8": {
+   "FRESH": 0.931857638888889,
+   "INHERIT": 0.904513888888889
+  },
+  "16": {
+   "FRESH": 0.904513888888889,
+   "INHERIT": 0.904513888888889
+  },
+  "32": {
+   "FRESH": 0.904513888888889,
+   "INHERIT": 0.904513888888889
+  }
+ },
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SYNTH-2",
+ "verdict": "PARTIAL",
+ "wall_seconds": 311.2
+}

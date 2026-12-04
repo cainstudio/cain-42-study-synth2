@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "synth2-inheritance-budget-2026-11-29",
+  "seal": "OMEGA-000000968",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T19:37:16Z",
+  "sealed_merkle_root": "1ae7844c47bdccfd360493800659f7477f7f0796a5e6f03f432c7239caf17f33",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]

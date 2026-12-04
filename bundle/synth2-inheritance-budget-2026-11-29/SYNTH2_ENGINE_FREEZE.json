@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.synth2.freeze.v1",
+ "frozen_at": "2026-11-29T17:30:24Z",
+ "engine_sha256": {
+  "cain/synth_organism/domain.py": "d76ae65e059819483e0aba68f5e8ad3dfbee1e3ad941ff297058703ede7c5970",
+  "cain/synth_organism/engine.py": "d6736ae5c98a4d6573185875699292f66f7ab3b8707674ab6a4c0341a02c9b84",
+  "cain/synth_organism/budget.py": "1d31077cbb681da5f9ea5764fbffac87e7febf40c48e959d1862a12fe6a62d32"
+ },
+ "preregistration_sha256": "5b602e336526016c52863a3feaba0bc28fcb7db3cd59383710fc95a4df00e739",
+ "deviation_D1": "pre-result: engine.execute returns 5 values; score_meta/sealed_genome unpacked 3. No sealed evaluation ran (crash before any result). Salts unchanged."
+}

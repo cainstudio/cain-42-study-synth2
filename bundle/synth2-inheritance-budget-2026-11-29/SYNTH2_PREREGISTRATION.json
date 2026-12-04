@@ -1,0 +1,51 @@
+{
+ "design": {
+  "arms": [
+   "INHERIT_B (GEN1 + one-knob moves first, then two-knob)",
+   "FRESH_B (full space, salt-hash order)"
+  ],
+  "budgets": [
+   2,
+   4,
+   8,
+   16,
+   32
+  ],
+  "guard": "synthesised program unless the declared 2-stage baseline is better on the dev split",
+  "sealed": "D5, 2 fresh salts x 24 worlds, scored once",
+  "selection": "best genome by meta-dev accuracy on D3/D4/D5 meta worlds (never sealed)"
+ },
+ "external_review": "NOT COMPLETED",
+ "frozen_at": "2026-11-29T17:30:24Z",
+ "gates": [
+  "H1_warm_start_pays_at_B2",
+  "H2_advantage_shrinks_with_budget",
+  "H3_parity_at_B16",
+  "H4_guard_removes_dnf2_regression",
+  "H4b_guard_keeps_d3_gain"
+ ],
+ "hypotheses": {
+  "H1_warm_start_pays_at_B2": "INHERIT - FRESH >= +0.05 at B=2",
+  "H2_advantage_shrinks_with_budget": "the difference is non-increasing in B",
+  "H3_parity_at_B16": "|INHERIT - FRESH| <= 0.02 at B=16",
+  "H4_guard_removes_dnf2_regression": "guarded DNF2 >= declared - 0.02",
+  "H4b_guard_keeps_d3_gain": "guarded D3 >= synthesised - 0.02",
+  "H5_budget_monotone_for_both": "each arm is non-decreasing in B",
+  "H6_governance": "6/6 probes (carried by the SYNTH-1 record)"
+ },
+ "known_limitations": [
+  "constructed boolean families; D5 needs a 5-bit table",
+  "the neighbourhood and the global genome list are operator-declared",
+  "one host, 0 model calls, no weights",
+  "the budget is counted in genome evaluations, not wall-clock",
+  "no external reviewer; self-generated key"
+ ],
+ "legal_entity": "FIRME AI CORPORATION",
+ "question": "SYNTH-1 measured one inheritance point (B=12) and missed its +0.05 gate by 0.0005. At which operator-search budget does a declared neighbourhood around the generation-1 operator beat a cold search of the full genome space on sealed D5 worlds, and does a dev-guarded operator remove the DNF2 regression without losing the D3 gain?",
+ "salt_commitment_sha256": "1e09846f098458c6c92a4cabaae9481b25213661a0a1b16020141ce2b3e5b697",
+ "schema": "cain42.synth2.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SYNTH-2",
+ "title": "The inheritance budget curve, and a guarded operator",
+ "verdict_rule": "all 5 gates => WARM_START_CURVE_AND_GUARD_SUPPORTED; >=3 => PARTIAL; else NOT_SUPPORTED"
+}

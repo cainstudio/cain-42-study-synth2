@@ -1,0 +1,20 @@
+{
+ "files": {
+  "LIMITATIONS.md": "68b58158bb38f949d6bb433b5fb65bd19b904d04ba50f009aab9905ba40d284f",
+  "REPORT.md": "0f89340e5aff217927bce655f6631d1abe902bc18be2abde18496f5b7e325327",
+  "SALTS2.revealed.json": "7ab06d073144facd3bf52447ce99ba67ae4c3d33c46c300499d43a89a4f12c2e",
+  "SYNTH2_ENGINE_FREEZE.json": "f806346820701e66f86f14632d945c70f8aa21e90ea38525fb9cb8be8d33d915",
+  "SYNTH2_PREREGISTRATION.json": "5b602e336526016c52863a3feaba0bc28fcb7db3cd59383710fc95a4df00e739",
+  "SYNTH2_ROWS.json": "f67fee441cbd5f9c9515cecc1b27b7e258851744733b9c05c7b3dbfbb95e1e0c",
+  "SYNTH2_RUN_REPORT.json": "d191d4e7c1f156927bbc7495010fda24dc4d15c5bdcee3ae59132c5c8f56b4d9",
+  "SYNTH2_SELECTED.json": "ac6e2cfa3e8923846fee585415d9cf08bd3d9ece20254b2fcf7697d197af3b6a",
+  "SYNTH_PUBLIC_KEY.json": "fef79bd95c8cd7680dd8537d8a58246389d757da7a853c99f29a06308ee1ab74",
+  "verify_synth2_offline.py": "9e9095ac79d8b173ef6d92b7bf35c72392e2294466ff13ab004df7014bd26f68",
+  "verify_synth_core.py": "1a16f072b24f8edf56bdd2bd8edeee218b85cbe947fcd465cdedcd143a2ad470"
+ },
+ "generated_at": "2026-11-29T19:21:35Z",
+ "public_key": "2fc788885fe461413a0356c95789c6dfb2496af1245190c679f5d0976882d1b3",
+ "schema": "cain42.synth2.manifest.v1",
+ "signature": "da4387650fe905ad2d74404e5fd916ac23de489de5c4ee435494786f2439bb6600841b3bc4ce96461ec6c4b2132d0f1eb78f30c9667d5b8d677b3faf0e137504",
+ "study": "SYNTH-2"
+}

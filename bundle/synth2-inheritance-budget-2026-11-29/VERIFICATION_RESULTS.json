@@ -1,0 +1,8 @@
+{
+ "ok": true,
+ "n_failures": 0,
+ "failures": [],
+ "rows_rechecked": 10,
+ "verdict": "PARTIAL",
+ "gates_passed": "4/5"
+}

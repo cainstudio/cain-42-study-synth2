@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "synth2-inheritance-budget-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+   "decision_id": "fd_940680d5ce7b4911a6beb824",
+   "ip_flagged": 0,
+   "merkle_root": "1ae7844c47bdccfd360493800659f7477f7f0796a5e6f03f432c7239caf17f33",
+   "seal_label": "OMEGA-000000968",
+   "seal_number": 968,
+   "sealed_at": "2026-11-29T19:37:16Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_synth2_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
